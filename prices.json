@@ -50,15 +50,15 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/21858286/french-avenue-spectre-ghost-eau-de-parfum-80-ml-for-menn": {
-      "price": 408.0,
+      "price": 344.0,
       "store": "csmegastore.no",
-      "lowest": 408.0,
+      "lowest": 344.0,
       "name": "French Avenue Spectre Ghost Eau de Parfum 80 ml for menn",
       "url": "https://www.csmegastore.no/i/21858286/french-avenue-spectre-ghost-eau-de-parfum-80-ml-for-menn",
       "target": null,
       "offers": [
         {
-          "price": 408.0,
+          "price": 344.0,
           "url": "https://www.csmegastore.no/i/21858286/french-avenue-spectre-ghost-eau-de-parfum-80-ml-for-menn",
           "store": "csmegastore.no",
           "name": "French Avenue Spectre Ghost Eau de Parfum 80 ml for menn"
@@ -68,6 +68,11 @@
         {
           "t": "2026-11-23T20:13:19+00:00",
           "price": 408.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-11-29T21:57:53+00:00",
+          "price": 344.0,
           "store": "csmegastore.no"
         }
       ],
@@ -651,10 +656,14 @@
       {
         "t": "2026-11-23T20:13:19+00:00",
         "price": 408.0
+      },
+      {
+        "t": "2026-11-29T21:57:53+00:00",
+        "price": 344.0
       }
     ],
     "errors": 0,
-    "lowest": 408.0
+    "lowest": 344.0
   },
   "https://www.csmegastore.no/i/24416466/french-avenue-pinnace-eau-de-parfum-parfyme-100-ml-unisex": {
     "url": "https://www.csmegastore.no/i/24416466/french-avenue-pinnace-eau-de-parfum-parfyme-100-ml-unisex",
@@ -733,7 +742,7 @@
         "price": 374.26
       }
     ],
-    "errors": 21,
+    "errors": 22,
     "lowest": 276.0
   },
   "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn": {
@@ -868,28 +877,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 51,
+    "errors": 52,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 51,
+    "errors": 52,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 51,
+    "errors": 52,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 51,
+    "errors": 52,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:09:24+00:00",
+ "updated": "2026-11-29T22:02:40+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -65,10 +65,10 @@
    "name": "French Avenue Spectre Ghost Eau de Parfum 80 ml for menn",
    "group": false,
    "target": null,
-   "price": 408.0,
+   "price": 344.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/21858286/french-avenue-spectre-ghost-eau-de-parfum-80-ml-for-menn",
-   "lowest": 408.0,
+   "lowest": 344.0,
    "highest": 408.0,
    "first": 408.0,
    "history": [
@@ -76,11 +76,16 @@
      "t": "2026-11-23T20:13:19+00:00",
      "price": 408.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-11-29T21:57:53+00:00",
+     "price": 344.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 408.0,
+     "price": 344.0,
      "url": "https://www.csmegastore.no/i/21858286/french-avenue-spectre-ghost-eau-de-parfum-80-ml-for-menn",
      "store": "csmegastore.no",
      "name": "French Avenue Spectre Ghost Eau de Parfum 80 ml for menn"
