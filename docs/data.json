@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:35:05+00:00",
+ "updated": "2026-11-30T04:35:19+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -423,11 +423,11 @@
    "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml",
    "group": false,
    "target": null,
-   "price": 383.0,
+   "price": 553.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
    "lowest": 281.0,
-   "highest": 394.0,
+   "highest": 553.0,
    "first": 281.0,
    "history": [
     {
@@ -469,11 +469,16 @@
      "t": "2026-11-30T01:30:44+00:00",
      "price": 383.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-11-30T04:30:57+00:00",
+     "price": 553.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 383.0,
+     "price": 553.0,
      "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
      "store": "csmegastore.no",
      "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml"
