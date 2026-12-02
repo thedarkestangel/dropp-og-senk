@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:10:45+00:00",
+ "updated": "2026-12-02T23:02:50+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -148,7 +148,7 @@
    "name": "Khadlaj Karus Blu Spice Eau de Parfum Spray for Unisex 3.4 Ounce",
    "group": false,
    "target": null,
-   "price": 297.0,
+   "price": 298.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
    "lowest": 295.0,
@@ -209,11 +209,16 @@
      "t": "2026-12-02T02:23:49+00:00",
      "price": 297.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-02T22:58:08+00:00",
+     "price": 298.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 297.0,
+     "price": 298.0,
      "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
      "store": "csmegastore.no",
      "name": "Khadlaj Karus Blu Spice Eau de Parfum Spray for Unisex 3.4 Ounce"
@@ -288,22 +293,27 @@
    "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 715.0,
+   "price": 730.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
    "lowest": 715.0,
-   "highest": 715.0,
+   "highest": 730.0,
    "first": 715.0,
    "history": [
     {
      "t": "2026-11-23T20:13:21+00:00",
      "price": 715.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-02T22:58:14+00:00",
+     "price": 730.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 715.0,
+     "price": 730.0,
      "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn"
@@ -493,7 +503,7 @@
    "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml",
    "group": false,
    "target": null,
-   "price": 548.0,
+   "price": 549.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
    "lowest": 281.0,
@@ -559,11 +569,16 @@
      "t": "2026-12-02T02:24:10+00:00",
      "price": 548.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-02T22:58:29+00:00",
+     "price": 549.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 548.0,
+     "price": 549.0,
      "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
      "store": "csmegastore.no",
      "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml"
@@ -577,7 +592,7 @@
    "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
    "group": false,
    "target": null,
-   "price": 539.0,
+   "price": 540.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
    "lowest": 449.0,
@@ -608,11 +623,16 @@
      "t": "2026-12-02T02:24:13+00:00",
      "price": 539.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-02T22:58:32+00:00",
+     "price": 540.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 539.0,
+     "price": 540.0,
      "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
      "store": "csmegastore.no",
      "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
