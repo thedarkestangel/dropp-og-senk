@@ -248,7 +248,9 @@
           "store": "csmegastore.no"
         }
       ],
-      "failed": []
+      "failed": [
+        "csmegastore.no"
+      ]
     },
     "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn": {
       "price": 715.0,
@@ -572,6 +574,18 @@
           "url": "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-berry-p88372",
           "store": "kjell.com",
           "name": "Google Fitbit Air skjermløst aktivitetsarmbånd Berry"
+        },
+        {
+          "price": 1199.0,
+          "url": "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-lavender-p88370",
+          "store": "kjell.com",
+          "name": "Google Fitbit Air skjermløst aktivitetsarmbånd Lavender"
+        },
+        {
+          "price": 1199.0,
+          "url": "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369",
+          "store": "kjell.com",
+          "name": "Google Fitbit Air skjermløst aktivitetsarmbånd Obsidian"
         }
       ],
       "history": [
@@ -585,9 +599,7 @@
         "elkjop.no",
         "elkjop.no",
         "elkjop.no",
-        "elkjop.no",
-        "kjell.com",
-        "kjell.com"
+        "elkjop.no"
       ]
     },
     "g:french avenue spectre ghost 80 ml": {
@@ -891,7 +903,7 @@
         "price": 262.0
       }
     ],
-    "errors": 0,
+    "errors": 1,
     "lowest": 262.0
   },
   "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn": {
@@ -1090,28 +1102,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 69,
+    "errors": 70,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 69,
+    "errors": 70,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 69,
+    "errors": 70,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 69,
+    "errors": 70,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {
@@ -1123,7 +1135,7 @@
         "price": 1199.0
       }
     ],
-    "errors": 1,
+    "errors": 0,
     "lowest": 1199.0
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-lavender-p88370": {
@@ -1135,7 +1147,7 @@
         "price": 1199.0
       }
     ],
-    "errors": 1,
+    "errors": 0,
     "lowest": 1199.0
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-berry-p88372": {
