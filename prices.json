@@ -458,7 +458,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml": {
-      "price": 549.0,
+      "price": 550.0,
       "store": "csmegastore.no",
       "lowest": 281.0,
       "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml",
@@ -466,7 +466,7 @@
       "target": null,
       "offers": [
         {
-          "price": 549.0,
+          "price": 550.0,
           "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
           "store": "csmegastore.no",
           "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml"
@@ -537,12 +537,17 @@
           "t": "2026-12-02T22:58:29+00:00",
           "price": 549.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-03T22:52:43+00:00",
+          "price": 550.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
     },
     "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex": {
-      "price": 540.0,
+      "price": 541.0,
       "store": "csmegastore.no",
       "lowest": 449.0,
       "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
@@ -550,7 +555,7 @@
       "target": null,
       "offers": [
         {
-          "price": 540.0,
+          "price": 541.0,
           "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
           "store": "csmegastore.no",
           "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
@@ -585,6 +590,11 @@
         {
           "t": "2026-12-02T22:58:32+00:00",
           "price": 540.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-03T22:52:46+00:00",
+          "price": 541.0,
           "store": "csmegastore.no"
         }
       ],
@@ -946,7 +956,7 @@
         "price": 262.0
       }
     ],
-    "errors": 14,
+    "errors": 15,
     "lowest": 262.0
   },
   "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn": {
@@ -1124,6 +1134,10 @@
       {
         "t": "2026-12-02T22:58:29+00:00",
         "price": 549.0
+      },
+      {
+        "t": "2026-12-03T22:52:43+00:00",
+        "price": 550.0
       }
     ],
     "errors": 0,
@@ -1156,6 +1170,10 @@
       {
         "t": "2026-12-02T22:58:32+00:00",
         "price": 540.0
+      },
+      {
+        "t": "2026-12-03T22:52:46+00:00",
+        "price": 541.0
       }
     ],
     "errors": 0,
@@ -1165,28 +1183,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 83,
+    "errors": 84,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 83,
+    "errors": 84,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 83,
+    "errors": 84,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 83,
+    "errors": 84,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {

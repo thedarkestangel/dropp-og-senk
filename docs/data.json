@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:12:54+00:00",
+ "updated": "2026-12-03T22:57:04+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -518,7 +518,7 @@
    "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml",
    "group": false,
    "target": null,
-   "price": 549.0,
+   "price": 550.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
    "lowest": 281.0,
@@ -589,11 +589,16 @@
      "t": "2026-12-02T22:58:29+00:00",
      "price": 549.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-03T22:52:43+00:00",
+     "price": 550.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 549.0,
+     "price": 550.0,
      "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
      "store": "csmegastore.no",
      "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml"
@@ -607,7 +612,7 @@
    "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
    "group": false,
    "target": null,
-   "price": 540.0,
+   "price": 541.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
    "lowest": 449.0,
@@ -643,11 +648,16 @@
      "t": "2026-12-02T22:58:32+00:00",
      "price": 540.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-03T22:52:46+00:00",
+     "price": 541.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 540.0,
+     "price": 541.0,
      "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
      "store": "csmegastore.no",
      "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
