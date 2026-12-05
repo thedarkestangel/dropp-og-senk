@@ -373,7 +373,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml": {
-      "price": 336.0,
+      "price": 335.0,
       "store": "csmegastore.no",
       "lowest": 255.0,
       "name": "Rayhaan Tiger Eau de Parfum spray 100 ml",
@@ -381,7 +381,7 @@
       "target": null,
       "offers": [
         {
-          "price": 336.0,
+          "price": 335.0,
           "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
           "store": "csmegastore.no",
           "name": "Rayhaan Tiger Eau de Parfum spray 100 ml"
@@ -431,6 +431,11 @@
         {
           "t": "2026-12-05T01:38:27+00:00",
           "price": 336.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-05T04:17:14+00:00",
+          "price": 335.0,
           "store": "csmegastore.no"
         }
       ],
@@ -496,7 +501,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml": {
-      "price": 554.0,
+      "price": 553.0,
       "store": "csmegastore.no",
       "lowest": 281.0,
       "name": "Emir Lueur d'Espoir Arena Intense Eau De Parfum 100 ml (unisex)",
@@ -504,7 +509,7 @@
       "target": null,
       "offers": [
         {
-          "price": 554.0,
+          "price": 553.0,
           "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
           "store": "csmegastore.no",
           "name": "Emir Lueur d'Espoir Arena Intense Eau De Parfum 100 ml (unisex)"
@@ -589,6 +594,11 @@
         {
           "t": "2026-12-05T01:38:33+00:00",
           "price": 554.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-05T04:17:20+00:00",
+          "price": 553.0,
           "store": "csmegastore.no"
         }
       ],
@@ -1124,6 +1134,10 @@
       {
         "t": "2026-12-05T01:38:27+00:00",
         "price": 336.0
+      },
+      {
+        "t": "2026-12-05T04:17:14+00:00",
+        "price": 335.0
       }
     ],
     "errors": 0,
@@ -1236,6 +1250,10 @@
       {
         "t": "2026-12-05T01:38:33+00:00",
         "price": 554.0
+      },
+      {
+        "t": "2026-12-05T04:17:20+00:00",
+        "price": 553.0
       }
     ],
     "errors": 0,
@@ -1289,28 +1307,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 93,
+    "errors": 94,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 93,
+    "errors": 94,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 93,
+    "errors": 94,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 93,
+    "errors": 94,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {
