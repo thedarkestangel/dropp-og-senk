@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:35:38+00:00",
+ "updated": "2026-12-07T13:40:05+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -399,7 +399,7 @@
    "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
    "group": false,
    "target": null,
-   "price": 559.0,
+   "price": 466.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
    "lowest": 359.0,
@@ -415,11 +415,16 @@
      "t": "2026-12-01T01:59:49+00:00",
      "price": 559.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-07T13:35:34+00:00",
+     "price": 466.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 559.0,
+     "price": 466.0,
      "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
