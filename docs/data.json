@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:42:01+00:00",
+ "updated": "2026-12-07T22:19:47+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -438,7 +438,7 @@
    "name": "Rayhaan Tiger Eau de Parfum spray 100 ml",
    "group": false,
    "target": null,
-   "price": 326.0,
+   "price": 335.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
    "lowest": 255.0,
@@ -514,11 +514,16 @@
      "t": "2026-12-07T04:29:11+00:00",
      "price": 326.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-07T22:15:19+00:00",
+     "price": 335.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 326.0,
+     "price": 335.0,
      "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Tiger Eau de Parfum spray 100 ml"
@@ -532,7 +537,7 @@
    "name": "Mancera Tonka Cola parfyme Eau de Parfum 120 ml Unisex",
    "group": false,
    "target": null,
-   "price": 913.0,
+   "price": 923.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/20221528/mancera-tonka-cola-parfyme-eau-de-parfum-120-ml-unisex",
    "lowest": 876.0,
@@ -593,11 +598,16 @@
      "t": "2026-12-07T04:29:14+00:00",
      "price": 913.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-07T22:15:21+00:00",
+     "price": 923.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 913.0,
+     "price": 923.0,
      "url": "https://www.csmegastore.no/i/20221528/mancera-tonka-cola-parfyme-eau-de-parfum-120-ml-unisex",
      "store": "csmegastore.no",
      "name": "Mancera Tonka Cola parfyme Eau de Parfum 120 ml Unisex"
@@ -611,7 +621,7 @@
    "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml",
    "group": false,
    "target": null,
-   "price": 554.0,
+   "price": 553.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
    "lowest": 281.0,
@@ -707,11 +717,16 @@
      "t": "2026-12-06T01:26:01+00:00",
      "price": 554.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-07T22:15:24+00:00",
+     "price": 553.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 554.0,
+     "price": 553.0,
      "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
      "store": "csmegastore.no",
      "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml"
