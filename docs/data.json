@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:58:13+00:00",
+ "updated": "2026-12-11T04:54:42+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -327,7 +327,7 @@
    "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex",
    "group": false,
    "target": null,
-   "price": 270.0,
+   "price": 272.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex",
    "lowest": 262.0,
@@ -403,11 +403,16 @@
      "t": "2026-12-11T01:53:35+00:00",
      "price": 270.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-11T04:50:03+00:00",
+     "price": 272.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 270.0,
+     "price": 272.0,
      "url": "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex",
      "store": "csmegastore.no",
      "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex"
@@ -528,11 +533,11 @@
    "name": "Rayhaan Tiger Eau de Parfum spray 100 ml",
    "group": false,
    "target": null,
-   "price": 332.0,
+   "price": 344.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
    "lowest": 255.0,
-   "highest": 336.0,
+   "highest": 344.0,
    "first": 255.0,
    "history": [
     {
@@ -639,11 +644,16 @@
      "t": "2026-12-11T01:53:47+00:00",
      "price": 332.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-11T04:50:15+00:00",
+     "price": 344.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 332.0,
+     "price": 344.0,
      "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Tiger Eau de Parfum spray 100 ml"
@@ -925,7 +935,7 @@
    "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
    "group": false,
    "target": null,
-   "price": 539.0,
+   "price": 543.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
    "lowest": 449.0,
@@ -1006,11 +1016,16 @@
      "t": "2026-12-10T22:27:14+00:00",
      "price": 539.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-11T04:50:24+00:00",
+     "price": 543.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 539.0,
+     "price": 543.0,
      "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
      "store": "csmegastore.no",
      "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
