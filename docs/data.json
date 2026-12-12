@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:22:03+00:00",
+ "updated": "2026-12-12T01:55:26+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -213,10 +213,10 @@
    "name": "Khadlaj Karus Blu Spice Eau de Parfum Spray for Unisex 3.4 Ounce",
    "group": false,
    "target": null,
-   "price": 290.0,
+   "price": 279.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
-   "lowest": 287.0,
+   "lowest": 279.0,
    "highest": 303.0,
    "first": 299.0,
    "history": [
@@ -324,11 +324,16 @@
      "t": "2026-12-11T22:17:20+00:00",
      "price": 290.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-12T01:50:44+00:00",
+     "price": 279.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 290.0,
+     "price": 279.0,
      "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
      "store": "csmegastore.no",
      "name": "Khadlaj Karus Blu Spice Eau de Parfum Spray for Unisex 3.4 Ounce"
@@ -446,10 +451,10 @@
    "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 730.0,
+   "price": 706.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
-   "lowest": 715.0,
+   "lowest": 706.0,
    "highest": 730.0,
    "first": 715.0,
    "history": [
@@ -462,11 +467,16 @@
      "t": "2026-12-02T22:58:14+00:00",
      "price": 730.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-12T01:50:50+00:00",
+     "price": 706.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 730.0,
+     "price": 706.0,
      "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn"
@@ -514,10 +524,10 @@
    "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
    "group": false,
    "target": null,
-   "price": 466.0,
+   "price": 297.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
-   "lowest": 359.0,
+   "lowest": 297.0,
    "highest": 559.0,
    "first": 359.0,
    "history": [
@@ -535,11 +545,16 @@
      "t": "2026-12-07T13:35:34+00:00",
      "price": 466.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-12T01:50:56+00:00",
+     "price": 297.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 466.0,
+     "price": 297.0,
      "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
@@ -806,10 +821,10 @@
    "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml",
    "group": false,
    "target": null,
-   "price": 553.0,
+   "price": 261.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
-   "lowest": 281.0,
+   "lowest": 261.0,
    "highest": 554.0,
    "first": 281.0,
    "history": [
@@ -947,11 +962,16 @@
      "t": "2026-12-11T22:17:41+00:00",
      "price": 553.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-12T01:51:05+00:00",
+     "price": 261.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 553.0,
+     "price": 261.0,
      "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
      "store": "csmegastore.no",
      "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml"
