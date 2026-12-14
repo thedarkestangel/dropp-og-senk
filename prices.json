@@ -1,7 +1,7 @@
 {
   "_status": {
     "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn": {
-      "price": 326.0,
+      "price": 302.0,
       "store": "csmegastore.no",
       "lowest": 288.0,
       "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
@@ -9,7 +9,7 @@
       "target": null,
       "offers": [
         {
-          "price": 326.0,
+          "price": 302.0,
           "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
           "store": "csmegastore.no",
           "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -145,12 +145,17 @@
           "t": "2026-12-14T04:58:46+00:00",
           "price": 326.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-14T22:21:19+00:00",
+          "price": 302.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
     },
     "https://www.csmegastore.no/i/21858286/french-avenue-spectre-ghost-eau-de-parfum-80-ml-for-menn": {
-      "price": 371.0,
+      "price": 347.0,
       "store": "csmegastore.no",
       "lowest": 344.0,
       "name": "French Avenue Spectre Ghost Eau de Parfum 80 ml for menn",
@@ -158,7 +163,7 @@
       "target": null,
       "offers": [
         {
-          "price": 371.0,
+          "price": 347.0,
           "url": "https://www.csmegastore.no/i/21858286/french-avenue-spectre-ghost-eau-de-parfum-80-ml-for-menn",
           "store": "csmegastore.no",
           "name": "French Avenue Spectre Ghost Eau de Parfum 80 ml for menn"
@@ -183,6 +188,11 @@
         {
           "t": "2026-12-14T04:58:50+00:00",
           "price": 371.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-14T22:21:22+00:00",
+          "price": 347.0,
           "store": "csmegastore.no"
         }
       ],
@@ -213,7 +223,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce": {
-      "price": 313.0,
+      "price": 279.0,
       "store": "csmegastore.no",
       "lowest": 279.0,
       "name": "Khadlaj Karus Blu Spice Eau de Parfum Spray for Unisex 3.4 Ounce",
@@ -221,7 +231,7 @@
       "target": null,
       "offers": [
         {
-          "price": 313.0,
+          "price": 279.0,
           "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
           "store": "csmegastore.no",
           "name": "Khadlaj Karus Blu Spice Eau de Parfum Spray for Unisex 3.4 Ounce"
@@ -342,12 +352,17 @@
           "t": "2026-12-14T04:58:55+00:00",
           "price": 313.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-14T22:21:28+00:00",
+          "price": 279.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
     },
     "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex": {
-      "price": 790.0,
+      "price": 756.0,
       "store": "csmegastore.no",
       "lowest": 262.0,
       "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex",
@@ -355,7 +370,7 @@
       "target": null,
       "offers": [
         {
-          "price": 790.0,
+          "price": 756.0,
           "url": "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex",
           "store": "csmegastore.no",
           "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex"
@@ -456,6 +471,11 @@
           "t": "2026-12-14T04:58:58+00:00",
           "price": 790.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-14T22:21:31+00:00",
+          "price": 756.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
@@ -534,7 +554,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml": {
-      "price": 418.0,
+      "price": 385.0,
       "store": "csmegastore.no",
       "lowest": 297.0,
       "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
@@ -542,7 +562,7 @@
       "target": null,
       "offers": [
         {
-          "price": 418.0,
+          "price": 385.0,
           "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
           "store": "csmegastore.no",
           "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
@@ -578,12 +598,17 @@
           "t": "2026-12-14T04:59:07+00:00",
           "price": 418.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-14T22:21:40+00:00",
+          "price": 385.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
     },
     "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml": {
-      "price": 234.0,
+      "price": 306.0,
       "store": "csmegastore.no",
       "lowest": 234.0,
       "name": "Rayhaan Tiger Eau de Parfum spray 100 ml",
@@ -591,7 +616,7 @@
       "target": null,
       "offers": [
         {
-          "price": 234.0,
+          "price": 306.0,
           "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
           "store": "csmegastore.no",
           "name": "Rayhaan Tiger Eau de Parfum spray 100 ml"
@@ -716,6 +741,11 @@
         {
           "t": "2026-12-14T04:59:11+00:00",
           "price": 234.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-14T22:21:43+00:00",
+          "price": 306.0,
           "store": "csmegastore.no"
         }
       ],
@@ -1010,7 +1040,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex": {
-      "price": 578.0,
+      "price": 545.0,
       "store": "csmegastore.no",
       "lowest": 449.0,
       "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
@@ -1018,7 +1048,7 @@
       "target": null,
       "offers": [
         {
-          "price": 578.0,
+          "price": 545.0,
           "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
           "store": "csmegastore.no",
           "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
@@ -1123,6 +1153,11 @@
         {
           "t": "2026-12-14T04:59:19+00:00",
           "price": 578.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-14T22:21:53+00:00",
+          "price": 545.0,
           "store": "csmegastore.no"
         }
       ],
@@ -1422,6 +1457,10 @@
       {
         "t": "2026-12-14T04:58:46+00:00",
         "price": 326.0
+      },
+      {
+        "t": "2026-12-14T22:21:19+00:00",
+        "price": 302.0
       }
     ],
     "errors": 0,
@@ -1446,6 +1485,10 @@
       {
         "t": "2026-12-14T04:58:50+00:00",
         "price": 371.0
+      },
+      {
+        "t": "2026-12-14T22:21:22+00:00",
+        "price": 347.0
       }
     ],
     "errors": 0,
@@ -1558,6 +1601,10 @@
       {
         "t": "2026-12-14T04:58:55+00:00",
         "price": 313.0
+      },
+      {
+        "t": "2026-12-14T22:21:28+00:00",
+        "price": 279.0
       }
     ],
     "errors": 0,
@@ -1642,6 +1689,10 @@
       {
         "t": "2026-12-14T04:58:58+00:00",
         "price": 790.0
+      },
+      {
+        "t": "2026-12-14T22:21:31+00:00",
+        "price": 756.0
       }
     ],
     "errors": 0,
@@ -1718,6 +1769,10 @@
       {
         "t": "2026-12-14T04:59:07+00:00",
         "price": 418.0
+      },
+      {
+        "t": "2026-12-14T22:21:40+00:00",
+        "price": 385.0
       }
     ],
     "errors": 0,
@@ -1822,6 +1877,10 @@
       {
         "t": "2026-12-14T04:59:10+00:00",
         "price": 234.0
+      },
+      {
+        "t": "2026-12-14T22:21:43+00:00",
+        "price": 306.0
       }
     ],
     "errors": 0,
@@ -2126,6 +2185,10 @@
       {
         "t": "2026-12-14T04:59:19+00:00",
         "price": 578.0
+      },
+      {
+        "t": "2026-12-14T22:21:52+00:00",
+        "price": 545.0
       }
     ],
     "errors": 0,
@@ -2135,28 +2198,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 171,
+    "errors": 172,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 171,
+    "errors": 172,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 171,
+    "errors": 172,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 171,
+    "errors": 172,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {
