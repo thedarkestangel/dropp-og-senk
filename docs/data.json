@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:57:16+00:00",
+ "updated": "2026-12-15T04:53:48+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -11,7 +11,7 @@
    "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 302.0,
+   "price": 303.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
    "lowest": 288.0,
@@ -152,11 +152,16 @@
      "t": "2026-12-14T22:21:19+00:00",
      "price": 302.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-15T04:48:58+00:00",
+     "price": 303.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 302.0,
+     "price": 303.0,
      "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -614,7 +619,7 @@
    "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
    "group": false,
    "target": null,
-   "price": 385.0,
+   "price": 375.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
    "lowest": 297.0,
@@ -655,11 +660,16 @@
      "t": "2026-12-14T22:21:40+00:00",
      "price": 385.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-15T04:49:19+00:00",
+     "price": 375.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 385.0,
+     "price": 375.0,
      "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
@@ -673,7 +683,7 @@
    "name": "Rayhaan Tiger Eau de Parfum spray 100 ml",
    "group": false,
    "target": null,
-   "price": 306.0,
+   "price": 307.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
    "lowest": 234.0,
@@ -804,11 +814,16 @@
      "t": "2026-12-14T22:21:43+00:00",
      "price": 306.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-15T04:49:21+00:00",
+     "price": 307.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 306.0,
+     "price": 307.0,
      "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Tiger Eau de Parfum spray 100 ml"
