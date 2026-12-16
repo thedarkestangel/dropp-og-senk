@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:59:11+00:00",
+ "updated": "2026-12-16T21:54:31+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -11,7 +11,7 @@
    "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 304.0,
+   "price": 308.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
    "lowest": 288.0,
@@ -162,11 +162,16 @@
      "t": "2026-12-15T22:27:36+00:00",
      "price": 304.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-16T21:49:39+00:00",
+     "price": 308.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 304.0,
+     "price": 308.0,
      "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -639,7 +644,7 @@
    "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
    "group": false,
    "target": null,
-   "price": 377.0,
+   "price": 376.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
    "lowest": 297.0,
@@ -695,11 +700,16 @@
      "t": "2026-12-16T03:53:02+00:00",
      "price": 377.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-16T21:50:00+00:00",
+     "price": 376.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 377.0,
+     "price": 376.0,
      "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
@@ -872,7 +882,7 @@
    "name": "Mancera Tonka Cola parfyme Eau de Parfum 120 ml Unisex",
    "group": false,
    "target": null,
-   "price": 1206.0,
+   "price": 1089.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/20221528/mancera-tonka-cola-parfyme-eau-de-parfum-120-ml-unisex",
    "lowest": 876.0,
@@ -988,11 +998,16 @@
      "t": "2026-12-15T01:52:52+00:00",
      "price": 1206.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-16T21:50:06+00:00",
+     "price": 1089.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 1206.0,
+     "price": 1089.0,
      "url": "https://www.csmegastore.no/i/20221528/mancera-tonka-cola-parfyme-eau-de-parfum-120-ml-unisex",
      "store": "csmegastore.no",
      "name": "Mancera Tonka Cola parfyme Eau de Parfum 120 ml Unisex"
