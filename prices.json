@@ -1,7 +1,7 @@
 {
   "_status": {
     "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn": {
-      "price": 308.0,
+      "price": 300.0,
       "store": "csmegastore.no",
       "lowest": 288.0,
       "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
@@ -9,7 +9,7 @@
       "target": null,
       "offers": [
         {
-          "price": 308.0,
+          "price": 300.0,
           "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
           "store": "csmegastore.no",
           "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -165,6 +165,11 @@
           "t": "2026-12-16T21:49:39+00:00",
           "price": 308.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-17T03:50:56+00:00",
+          "price": 300.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
@@ -238,7 +243,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce": {
-      "price": 294.0,
+      "price": 281.0,
       "store": "csmegastore.no",
       "lowest": 279.0,
       "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex",
@@ -246,7 +251,7 @@
       "target": null,
       "offers": [
         {
-          "price": 294.0,
+          "price": 281.0,
           "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
           "store": "csmegastore.no",
           "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex"
@@ -387,12 +392,17 @@
           "t": "2026-12-17T01:08:28+00:00",
           "price": 294.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-17T03:51:05+00:00",
+          "price": 281.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
     },
     "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex": {
-      "price": 461.0,
+      "price": 756.0,
       "store": "csmegastore.no",
       "lowest": 262.0,
       "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex",
@@ -400,7 +410,7 @@
       "target": null,
       "offers": [
         {
-          "price": 461.0,
+          "price": 756.0,
           "url": "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex",
           "store": "csmegastore.no",
           "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex"
@@ -516,6 +526,11 @@
           "t": "2026-12-17T01:08:31+00:00",
           "price": 461.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-17T03:51:08+00:00",
+          "price": 756.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
@@ -614,15 +629,15 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml": {
-      "price": 376.0,
+      "price": 260.0,
       "store": "csmegastore.no",
-      "lowest": 297.0,
+      "lowest": 260.0,
       "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
       "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
       "target": null,
       "offers": [
         {
-          "price": 376.0,
+          "price": 260.0,
           "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
           "store": "csmegastore.no",
           "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
@@ -683,12 +698,17 @@
           "t": "2026-12-16T21:50:00+00:00",
           "price": 376.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-17T03:51:16+00:00",
+          "price": 260.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
     },
     "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml": {
-      "price": 323.0,
+      "price": 344.0,
       "store": "csmegastore.no",
       "lowest": 234.0,
       "name": "Rayhaan Tiger Eau de Parfum spray 100 ml",
@@ -696,7 +716,7 @@
       "target": null,
       "offers": [
         {
-          "price": 323.0,
+          "price": 344.0,
           "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
           "store": "csmegastore.no",
           "name": "Rayhaan Tiger Eau de Parfum spray 100 ml"
@@ -842,6 +862,11 @@
           "t": "2026-12-17T01:08:43+00:00",
           "price": 323.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-17T03:51:19+00:00",
+          "price": 344.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
@@ -981,7 +1006,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml": {
-      "price": 377.0,
+      "price": 304.0,
       "store": "csmegastore.no",
       "lowest": 261.0,
       "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml",
@@ -989,7 +1014,7 @@
       "target": null,
       "offers": [
         {
-          "price": 377.0,
+          "price": 304.0,
           "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
           "store": "csmegastore.no",
           "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml"
@@ -1164,6 +1189,11 @@
         {
           "t": "2026-12-17T01:08:49+00:00",
           "price": 377.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-17T03:51:25+00:00",
+          "price": 304.0,
           "store": "csmegastore.no"
         }
       ],
@@ -1623,6 +1653,10 @@
       {
         "t": "2026-12-16T21:49:39+00:00",
         "price": 308.0
+      },
+      {
+        "t": "2026-12-17T03:50:56+00:00",
+        "price": 300.0
       }
     ],
     "errors": 0,
@@ -1779,6 +1813,10 @@
       {
         "t": "2026-12-17T01:08:28+00:00",
         "price": 294.0
+      },
+      {
+        "t": "2026-12-17T03:51:05+00:00",
+        "price": 281.0
       }
     ],
     "errors": 0,
@@ -1875,6 +1913,10 @@
       {
         "t": "2026-12-17T01:08:31+00:00",
         "price": 461.0
+      },
+      {
+        "t": "2026-12-17T03:51:08+00:00",
+        "price": 756.0
       }
     ],
     "errors": 0,
@@ -1987,10 +2029,14 @@
       {
         "t": "2026-12-16T21:50:00+00:00",
         "price": 376.0
+      },
+      {
+        "t": "2026-12-17T03:51:16+00:00",
+        "price": 260.0
       }
     ],
     "errors": 0,
-    "lowest": 297.0
+    "lowest": 260.0
   },
   "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml": {
     "url": "https://www.csmegastore.no/i/24802862/rayhaan-tiger-eau-de-parfum-spray-100-ml",
@@ -2107,6 +2153,10 @@
       {
         "t": "2026-12-17T01:08:43+00:00",
         "price": 323.0
+      },
+      {
+        "t": "2026-12-17T03:51:19+00:00",
+        "price": 344.0
       }
     ],
     "errors": 0,
@@ -2351,6 +2401,10 @@
       {
         "t": "2026-12-17T01:08:48+00:00",
         "price": 377.0
+      },
+      {
+        "t": "2026-12-17T03:51:25+00:00",
+        "price": 304.0
       }
     ],
     "errors": 0,
@@ -2468,28 +2522,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 189,
+    "errors": 190,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 189,
+    "errors": 190,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 189,
+    "errors": 190,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 189,
+    "errors": 190,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {
