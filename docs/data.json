@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:52:58+00:00",
+ "updated": "2026-12-18T01:12:51+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -11,7 +11,7 @@
    "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 300.0,
+   "price": 306.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
    "lowest": 288.0,
@@ -172,11 +172,16 @@
      "t": "2026-12-17T03:50:56+00:00",
      "price": 300.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-18T01:08:00+00:00",
+     "price": 306.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 300.0,
+     "price": 306.0,
      "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -576,7 +581,7 @@
    "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 680.0,
+   "price": 688.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
    "lowest": 672.0,
@@ -617,11 +622,16 @@
      "t": "2026-12-17T01:08:34+00:00",
      "price": 680.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-18T01:08:14+00:00",
+     "price": 688.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 680.0,
+     "price": 688.0,
      "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn"

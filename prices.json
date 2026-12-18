@@ -1,7 +1,7 @@
 {
   "_status": {
     "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn": {
-      "price": 300.0,
+      "price": 306.0,
       "store": "csmegastore.no",
       "lowest": 288.0,
       "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
@@ -9,7 +9,7 @@
       "target": null,
       "offers": [
         {
-          "price": 300.0,
+          "price": 306.0,
           "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
           "store": "csmegastore.no",
           "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -169,6 +169,11 @@
         {
           "t": "2026-12-17T03:50:56+00:00",
           "price": 300.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-18T01:08:00+00:00",
+          "price": 306.0,
           "store": "csmegastore.no"
         }
       ],
@@ -541,7 +546,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn": {
-      "price": 680.0,
+      "price": 688.0,
       "store": "csmegastore.no",
       "lowest": 672.0,
       "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn",
@@ -549,7 +554,7 @@
       "target": null,
       "offers": [
         {
-          "price": 680.0,
+          "price": 688.0,
           "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
           "store": "csmegastore.no",
           "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn"
@@ -589,6 +594,11 @@
         {
           "t": "2026-12-17T01:08:34+00:00",
           "price": 680.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-18T01:08:14+00:00",
+          "price": 688.0,
           "store": "csmegastore.no"
         }
       ],
@@ -1672,6 +1682,10 @@
       {
         "t": "2026-12-17T03:50:56+00:00",
         "price": 300.0
+      },
+      {
+        "t": "2026-12-18T01:08:00+00:00",
+        "price": 306.0
       }
     ],
     "errors": 0,
@@ -1972,6 +1986,10 @@
       {
         "t": "2026-12-17T01:08:34+00:00",
         "price": 680.0
+      },
+      {
+        "t": "2026-12-18T01:08:14+00:00",
+        "price": 688.0
       }
     ],
     "errors": 0,
@@ -2549,28 +2567,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 196,
+    "errors": 197,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 196,
+    "errors": 197,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 196,
+    "errors": 197,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 196,
+    "errors": 197,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {
