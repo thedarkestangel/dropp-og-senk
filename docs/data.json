@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:49:30+00:00",
+ "updated": "2026-12-19T01:11:25+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -11,7 +11,7 @@
    "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 299.0,
+   "price": 301.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
    "lowest": 288.0,
@@ -182,11 +182,16 @@
      "t": "2026-12-18T03:55:50+00:00",
      "price": 299.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-19T01:06:34+00:00",
+     "price": 301.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 299.0,
+     "price": 301.0,
      "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -278,7 +283,7 @@
    "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex",
    "group": false,
    "target": null,
-   "price": 280.0,
+   "price": 289.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
    "lowest": 279.0,
@@ -434,11 +439,16 @@
      "t": "2026-12-18T03:55:59+00:00",
      "price": 280.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-19T01:06:43+00:00",
+     "price": 289.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 280.0,
+     "price": 289.0,
      "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
      "store": "csmegastore.no",
      "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex"
@@ -591,7 +601,7 @@
    "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 688.0,
+   "price": 680.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
    "lowest": 672.0,
@@ -637,11 +647,16 @@
      "t": "2026-12-18T01:08:14+00:00",
      "price": 688.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-19T01:06:49+00:00",
+     "price": 680.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 688.0,
+     "price": 680.0,
      "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn"
@@ -699,7 +714,7 @@
    "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
    "group": false,
    "target": null,
-   "price": 255.0,
+   "price": 259.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
    "lowest": 255.0,
@@ -770,11 +785,16 @@
      "t": "2026-12-18T03:56:11+00:00",
      "price": 255.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-19T01:06:55+00:00",
+     "price": 259.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 255.0,
+     "price": 259.0,
      "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
@@ -957,7 +977,7 @@
    "name": "Mancera Tonka Cola parfyme Eau de Parfum 120 ml Unisex",
    "group": false,
    "target": null,
-   "price": 1074.0,
+   "price": 1079.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/20221528/mancera-tonka-cola-parfyme-eau-de-parfum-120-ml-unisex",
    "lowest": 876.0,
@@ -1083,11 +1103,16 @@
      "t": "2026-12-18T03:56:17+00:00",
      "price": 1074.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-19T01:07:01+00:00",
+     "price": 1079.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 1074.0,
+     "price": 1079.0,
      "url": "https://www.csmegastore.no/i/20221528/mancera-tonka-cola-parfyme-eau-de-parfum-120-ml-unisex",
      "store": "csmegastore.no",
      "name": "Mancera Tonka Cola parfyme Eau de Parfum 120 ml Unisex"
@@ -1101,7 +1126,7 @@
    "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml",
    "group": false,
    "target": null,
-   "price": 354.0,
+   "price": 344.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
    "lowest": 261.0,
@@ -1292,11 +1317,16 @@
      "t": "2026-12-18T03:56:20+00:00",
      "price": 354.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-19T01:07:04+00:00",
+     "price": 344.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 354.0,
+     "price": 344.0,
      "url": "https://www.csmegastore.no/i/24588965/emir-arena-intense-lueur-d-espoir-eau-de-parfum-100ml",
      "store": "csmegastore.no",
      "name": "Emir Arena Intense Lueur D'Espoir Eau De Parfum 100ml"
@@ -1310,7 +1340,7 @@
    "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
    "group": false,
    "target": null,
-   "price": 545.0,
+   "price": 542.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
    "lowest": 449.0,
@@ -1451,11 +1481,16 @@
      "t": "2026-12-18T03:56:23+00:00",
      "price": 545.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-19T01:07:07+00:00",
+     "price": 542.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 545.0,
+     "price": 542.0,
      "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
      "store": "csmegastore.no",
      "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
