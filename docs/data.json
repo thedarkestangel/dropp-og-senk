@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:09:17+00:00",
+ "updated": "2026-12-20T03:55:09+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -477,7 +477,7 @@
    "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex",
    "group": false,
    "target": null,
-   "price": 457.0,
+   "price": 756.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex",
    "lowest": 262.0,
@@ -603,11 +603,16 @@
      "t": "2026-12-19T03:50:54+00:00",
      "price": 457.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-20T03:50:30+00:00",
+     "price": 756.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 457.0,
+     "price": 756.0,
      "url": "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex",
      "store": "csmegastore.no",
      "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex"
@@ -734,7 +739,7 @@
    "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
    "group": false,
    "target": null,
-   "price": 258.0,
+   "price": 252.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
    "lowest": 252.0,
@@ -820,11 +825,16 @@
      "t": "2026-12-20T01:04:47+00:00",
      "price": 258.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-20T03:50:39+00:00",
+     "price": 252.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 258.0,
+     "price": 252.0,
      "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
      "store": "csmegastore.no",
      "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
