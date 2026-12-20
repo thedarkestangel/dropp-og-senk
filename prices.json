@@ -694,7 +694,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml": {
-      "price": 252.0,
+      "price": 254.0,
       "store": "csmegastore.no",
       "lowest": 252.0,
       "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml",
@@ -702,7 +702,7 @@
       "target": null,
       "offers": [
         {
-          "price": 252.0,
+          "price": 254.0,
           "url": "https://www.csmegastore.no/i/25861143/rayhaan-nava-sol-eau-de-parfum-unisexparfyme-100-ml",
           "store": "csmegastore.no",
           "name": "Rayhaan Nava Sol Eau de Parfum unisexparfyme 100 ml"
@@ -792,6 +792,11 @@
         {
           "t": "2026-12-20T03:50:39+00:00",
           "price": 252.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-20T21:55:40+00:00",
+          "price": 254.0,
           "store": "csmegastore.no"
         }
       ],
@@ -962,7 +967,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/20221528/mancera-tonka-cola-parfyme-eau-de-parfum-120-ml-unisex": {
-      "price": 1062.0,
+      "price": 1047.0,
       "store": "csmegastore.no",
       "lowest": 876.0,
       "name": "Mancera Tonka Cola parfyme Eau de Parfum 120 ml Unisex",
@@ -970,7 +975,7 @@
       "target": null,
       "offers": [
         {
-          "price": 1062.0,
+          "price": 1047.0,
           "url": "https://www.csmegastore.no/i/20221528/mancera-tonka-cola-parfyme-eau-de-parfum-120-ml-unisex",
           "store": "csmegastore.no",
           "name": "Mancera Tonka Cola parfyme Eau de Parfum 120 ml Unisex"
@@ -1110,6 +1115,11 @@
         {
           "t": "2026-12-20T01:04:53+00:00",
           "price": 1062.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-20T21:55:46+00:00",
+          "price": 1047.0,
           "store": "csmegastore.no"
         }
       ],
@@ -2250,6 +2260,10 @@
       {
         "t": "2026-12-20T03:50:39+00:00",
         "price": 252.0
+      },
+      {
+        "t": "2026-12-20T21:55:40+00:00",
+        "price": 254.0
       }
     ],
     "errors": 0,
@@ -2490,6 +2504,10 @@
       {
         "t": "2026-12-20T01:04:53+00:00",
         "price": 1062.0
+      },
+      {
+        "t": "2026-12-20T21:55:46+00:00",
+        "price": 1047.0
       }
     ],
     "errors": 0,
@@ -2783,28 +2801,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 219,
+    "errors": 220,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 219,
+    "errors": 220,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 219,
+    "errors": 220,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 219,
+    "errors": 220,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {
