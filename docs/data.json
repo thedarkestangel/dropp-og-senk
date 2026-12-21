@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:00:09+00:00",
+ "updated": "2026-12-21T01:42:10+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -293,7 +293,7 @@
    "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex",
    "group": false,
    "target": null,
-   "price": 278.0,
+   "price": 280.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
    "lowest": 278.0,
@@ -459,11 +459,16 @@
      "t": "2026-12-19T03:50:51+00:00",
      "price": 278.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-21T01:37:27+00:00",
+     "price": 280.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 278.0,
+     "price": 280.0,
      "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
      "store": "csmegastore.no",
      "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex"
@@ -626,7 +631,7 @@
    "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 680.0,
+   "price": 730.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
    "lowest": 672.0,
@@ -677,11 +682,16 @@
      "t": "2026-12-19T01:06:49+00:00",
      "price": 680.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-21T01:37:34+00:00",
+     "price": 730.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 680.0,
+     "price": 730.0,
      "url": "https://www.csmegastore.no/i/21858080/afnan-supremacy-collector-s-edition-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Afnan Supremacy Collector's Edition parfyme 100 ml for menn"
