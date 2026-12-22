@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:55:08+00:00",
+ "updated": "2026-12-22T01:17:49+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -1435,7 +1435,7 @@
    "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
    "group": false,
    "target": null,
-   "price": 540.0,
+   "price": 539.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
    "lowest": 449.0,
@@ -1586,11 +1586,16 @@
      "t": "2026-12-19T03:51:17+00:00",
      "price": 540.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-22T01:13:30+00:00",
+     "price": 539.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 540.0,
+     "price": 539.0,
      "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
      "store": "csmegastore.no",
      "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
