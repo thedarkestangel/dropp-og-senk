@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:20:27+00:00",
+ "updated": "2026-12-23T04:03:42+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -11,7 +11,7 @@
    "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 319.0,
+   "price": 320.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
    "lowest": 288.0,
@@ -212,11 +212,16 @@
      "t": "2026-12-23T01:15:34+00:00",
      "price": 319.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-23T03:58:50+00:00",
+     "price": 320.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 319.0,
+     "price": 320.0,
      "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -313,10 +318,10 @@
    "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex",
    "group": false,
    "target": null,
-   "price": 286.0,
+   "price": 275.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
-   "lowest": 278.0,
+   "lowest": 275.0,
    "highest": 313.0,
    "first": 299.0,
    "history": [
@@ -499,11 +504,16 @@
      "t": "2026-12-23T01:15:42+00:00",
      "price": 286.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-23T03:58:59+00:00",
+     "price": 275.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 286.0,
+     "price": 275.0,
      "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
      "store": "csmegastore.no",
      "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex"
@@ -517,7 +527,7 @@
    "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex",
    "group": false,
    "target": null,
-   "price": 299.0,
+   "price": 756.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex",
    "lowest": 262.0,
@@ -658,11 +668,16 @@
      "t": "2026-12-23T01:15:46+00:00",
      "price": 299.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-23T03:59:02+00:00",
+     "price": 756.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 299.0,
+     "price": 756.0,
      "url": "https://www.csmegastore.no/i/24114930/khadlaj-karus-secret-musk-parfyme-100-ml-unisex",
      "store": "csmegastore.no",
      "name": "Khadlaj Karus Secret Musk parfyme 100 ml Unisex"
@@ -1485,7 +1500,7 @@
    "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
    "group": false,
    "target": null,
-   "price": 537.0,
+   "price": 538.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
    "lowest": 449.0,
@@ -1651,11 +1666,16 @@
      "t": "2026-12-23T01:16:08+00:00",
      "price": 537.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2026-12-23T03:59:23+00:00",
+     "price": 538.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 537.0,
+     "price": 538.0,
      "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
      "store": "csmegastore.no",
      "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
