@@ -1,7 +1,7 @@
 {
   "_status": {
     "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn": {
-      "price": 321.0,
+      "price": 324.0,
       "store": "csmegastore.no",
       "lowest": 288.0,
       "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
@@ -9,7 +9,7 @@
       "target": null,
       "offers": [
         {
-          "price": 321.0,
+          "price": 324.0,
           "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
           "store": "csmegastore.no",
           "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -220,6 +220,11 @@
           "t": "2026-12-24T01:28:38+00:00",
           "price": 321.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-24T10:21:42+00:00",
+          "price": 324.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
@@ -298,7 +303,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce": {
-      "price": 276.0,
+      "price": 287.0,
       "store": "csmegastore.no",
       "lowest": 275.0,
       "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex",
@@ -306,7 +311,7 @@
       "target": null,
       "offers": [
         {
-          "price": 276.0,
+          "price": 287.0,
           "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
           "store": "csmegastore.no",
           "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex"
@@ -501,6 +506,11 @@
         {
           "t": "2026-12-24T01:28:47+00:00",
           "price": 276.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-24T10:21:51+00:00",
+          "price": 287.0,
           "store": "csmegastore.no"
         }
       ],
@@ -1460,7 +1470,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex": {
-      "price": 537.0,
+      "price": 538.0,
       "store": "csmegastore.no",
       "lowest": 449.0,
       "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex",
@@ -1468,7 +1478,7 @@
       "target": null,
       "offers": [
         {
-          "price": 537.0,
+          "price": 538.0,
           "url": "https://www.csmegastore.no/i/26019818/arabiyat-prestige-marwa-parfyme-extrait-de-parfum-60-ml-unisex",
           "store": "csmegastore.no",
           "name": "Arabiyat Prestige Marwa parfyme, Extrait de Parfum 60 ml, unisex"
@@ -1643,6 +1653,11 @@
         {
           "t": "2026-12-24T01:29:12+00:00",
           "price": 537.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-24T10:22:15+00:00",
+          "price": 538.0,
           "store": "csmegastore.no"
         }
       ],
@@ -2002,6 +2017,10 @@
       {
         "t": "2026-12-24T01:28:38+00:00",
         "price": 321.0
+      },
+      {
+        "t": "2026-12-24T10:21:42+00:00",
+        "price": 324.0
       }
     ],
     "errors": 0,
@@ -2206,6 +2225,10 @@
       {
         "t": "2026-12-24T01:28:47+00:00",
         "price": 276.0
+      },
+      {
+        "t": "2026-12-24T10:21:51+00:00",
+        "price": 287.0
       }
     ],
     "errors": 0,
@@ -3062,6 +3085,10 @@
       {
         "t": "2026-12-24T01:29:12+00:00",
         "price": 537.0
+      },
+      {
+        "t": "2026-12-24T10:22:15+00:00",
+        "price": 538.0
       }
     ],
     "errors": 0,
@@ -3071,28 +3098,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 244,
+    "errors": 245,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 244,
+    "errors": 245,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 244,
+    "errors": 245,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 244,
+    "errors": 245,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {
