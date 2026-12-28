@@ -1,7 +1,7 @@
 {
   "_status": {
     "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn": {
-      "price": 289.0,
+      "price": 290.0,
       "store": "csmegastore.no",
       "lowest": 288.0,
       "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
@@ -9,7 +9,7 @@
       "target": null,
       "offers": [
         {
-          "price": 289.0,
+          "price": 290.0,
           "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
           "store": "csmegastore.no",
           "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
@@ -240,6 +240,11 @@
           "t": "2026-12-26T09:57:20+00:00",
           "price": 289.0,
           "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-28T11:28:15+00:00",
+          "price": 290.0,
+          "store": "csmegastore.no"
         }
       ],
       "failed": []
@@ -318,7 +323,7 @@
       "failed": []
     },
     "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce": {
-      "price": 203.0,
+      "price": 204.0,
       "store": "csmegastore.no",
       "lowest": 203.0,
       "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex",
@@ -326,7 +331,7 @@
       "target": null,
       "offers": [
         {
-          "price": 203.0,
+          "price": 204.0,
           "url": "https://www.csmegastore.no/i/25991947/khadlaj-karus-blu-spice-eau-de-parfum-spray-for-unisex-3-4-ounce",
           "store": "csmegastore.no",
           "name": "Khadlaj Karus Blu Spice eau de parfum 100 ml unisex"
@@ -541,6 +546,11 @@
         {
           "t": "2026-12-27T05:43:49+00:00",
           "price": 203.0,
+          "store": "csmegastore.no"
+        },
+        {
+          "t": "2026-12-28T11:28:24+00:00",
+          "price": 204.0,
           "store": "csmegastore.no"
         }
       ],
@@ -2123,6 +2133,10 @@
       {
         "t": "2026-12-26T09:57:19+00:00",
         "price": 289.0
+      },
+      {
+        "t": "2026-12-28T11:28:15+00:00",
+        "price": 290.0
       }
     ],
     "errors": 0,
@@ -2343,6 +2357,10 @@
       {
         "t": "2026-12-27T05:43:49+00:00",
         "price": 203.0
+      },
+      {
+        "t": "2026-12-28T11:28:24+00:00",
+        "price": 204.0
       }
     ],
     "errors": 0,
@@ -3260,28 +3278,28 @@
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-obsidian/1096941",
     "name": null,
     "history": [],
-    "errors": 257,
+    "errors": 258,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-lavender/1096942",
     "name": null,
     "history": [],
-    "errors": 257,
+    "errors": 258,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-berry/1096943",
     "name": null,
     "history": [],
-    "errors": 257,
+    "errors": 258,
     "lowest": null
   },
   "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444": {
     "url": "https://www.elkjop.no/product/sport-hobby-og-fritid/sport-og-trening/aktivitetsmaler/google-fitbit-air-aktivitetssporer-fog/1100444",
     "name": null,
     "history": [],
-    "errors": 257,
+    "errors": 258,
     "lowest": null
   },
   "https://www.kjell.com/no/produkter/mobilt/smartklokker-og-ringer/fitbit-klokker/google-fitbit-air-skjermlost-aktivitetsarmband-obsidian-p88369": {
