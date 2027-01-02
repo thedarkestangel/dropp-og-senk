@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:41:27+00:00",
+ "updated": "2027-01-02T06:15:57+00:00",
  "repo": "thedarkestangel/dropp-og-senk",
  "issue": {
   "number": 1,
@@ -11,7 +11,7 @@
    "name": "Khadlaj Onyx Gold parfyme 100 ml for menn",
    "group": false,
    "target": null,
-   "price": 289.0,
+   "price": 288.0,
    "store": "csmegastore.no",
    "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
    "lowest": 288.0,
@@ -262,11 +262,16 @@
      "t": "2026-12-31T06:19:56+00:00",
      "price": 289.0,
      "store": "csmegastore.no"
+    },
+    {
+     "t": "2027-01-02T06:11:06+00:00",
+     "price": 288.0,
+     "store": "csmegastore.no"
     }
    ],
    "offers": [
     {
-     "price": 289.0,
+     "price": 288.0,
      "url": "https://www.csmegastore.no/i/25112562/khadlaj-onyx-gold-parfyme-100-ml-for-menn",
      "store": "csmegastore.no",
      "name": "Khadlaj Onyx Gold parfyme 100 ml for menn"
